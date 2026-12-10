@@ -1,0 +1,24 @@
+{
+  "name": "syncaida",
+  "version": "1.0.0",
+  "description": "Connects to Syncaida, the connected business platform for CRM, projects, jobs, manufacturing, inventory, tickets, calendar, and email, through the hosted Syncaida MCP server.",
+  "author": {
+    "name": "Syncaida",
+    "url": "https://syncaida.com"
+  },
+  "homepage": "https://syncaida.com",
+  "repository": "https://github.com/Scripted-Ventures-NZ/syncaida-grok-plugin",
+  "license": "MIT",
+  "keywords": [
+    "syncaida",
+    "syncaida crm",
+    "syncaida erp",
+    "syncaida jobs",
+    "syncaida inventory",
+    "syncaida projects",
+    "syncaida tickets",
+    "syncaida calendar",
+    "syncaida email",
+    "syncaida mcp"
+  ]
+}

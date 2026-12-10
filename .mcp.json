@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "syncaida": {
+      "type": "http",
+      "url": "https://mcp.syncaida.com/mcp"
+    }
+  }
+}
